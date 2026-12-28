@@ -1,22 +1,22 @@
 {
-  "zonaHoraria": "-05:00",
-  "avisos": [
+  "timezone": "-05:00",
+  "popups": [
     {
-      "id": "prueba-instalacion",
-      "etiqueta": "Prueba",
-      "titulo": "¡La instalación funciona!",
-      "texto": "Si ves este aviso, el sistema quedó bien instalado en este sitio.\nSolo aparece en la página **/prueba-avisos**, así que nadie más lo ve.",
-      "plantilla": "destacado",
-      "tema": "spring-living",
-      "fondo": { "tipo": "degradado" },
-      "boton": { "texto": "Perfecto" },
-      "sitios": ["wordpress", "wocode", "wix"],
-      "inicio": "2026-12-01 00:00",
-      "fin": "2027-01-31 23:59",
-      "frecuencia": "siempre",
-      "retraso": 0,
-      "paginas": ["/prueba-avisos"],
-      "movil": { "estilo": "hoja" }
+      "id": "installation-test",
+      "label": "Test",
+      "title": "The installation works!",
+      "text": "If you can see this notice, the system is installed correctly on this site.\nIt only appears on the **/popup-test** page, so nobody else sees it.",
+      "template": "featured",
+      "theme": "spring-living",
+      "background": { "type": "gradient" },
+      "button": { "text": "Great" },
+      "sites": ["wordpress", "wocode", "wix"],
+      "start": "2026-12-01 00:00",
+      "end": "2027-01-31 23:59",
+      "frequency": "always",
+      "delay": 0,
+      "pages": ["/popup-test"],
+      "mobile": { "style": "sheet" }
     }
   ]
 }
